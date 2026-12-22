@@ -406,6 +406,7 @@ Sometimes even when you do everything right you may still end up in jail...
 - [Nmap Xmas Scan - It's the most alarming time of the year!](https://linuxhint.com/nmap_xmas_scan/)
 - [Spiderfoot - A OSINT collection tool](https://github.com/smicallef/spiderfoot)
 - [OSINT Framework - A collection of OSINT resources](https://osintframework.com/)
+- [NetAPI - Every registered domain per TLD, with IP, DNS, registrar, WHOIS dates and the daily new and deleted domains](https://netapi.com/datasets-all-domains/)
 - [UserSearch - Username, email and phone research](https://usersearch.com/) brings premium OSINT data from multiple providers into one platform; some username checks need no account, while full access requires an account and premium data is paid.
 - [Shodan - Search exposed devices across the world](https://www.shodan.io/)
 - [Nessus - A vaulneribility scanning suite](https://www.tenable.com/products/nessus)
